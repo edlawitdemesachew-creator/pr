@@ -1,0 +1,264 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(48, 21, 1);
+  color: wheat;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navigation */
+.headerr {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 12px;
+}
+
+.headerr a {
+  text-decoration: none;
+}
+
+.r {
+  background-color: rgb(48, 21, 1);
+  color: wheat;
+  border: 1px solid wheat;
+  border-radius: 8px;
+  padding: 8px 11px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.r:hover {
+  background-color: wheat;
+  color: rgb(29, 1, 0);
+}
+
+/* Hero Section */
+.sc1 {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 44px 18px;
+  text-align: center;
+}
+
+h1 {
+  color: wheat;
+  font-size: 2rem;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+.sc1 p {
+  color: wheat;
+  max-width: 640px;
+  margin: 0 auto 24px auto;
+  font-size: 1rem;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button,
+.btn {
+  background-color: rgb(48, 21, 1);
+  color: wheat;
+  border: 1px solid wheat;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover,
+.btn:hover {
+  background-color: wheat;
+  color: rgb(29, 1, 0);
+}
+
+/* About & Services Section */
+.sc2 {
+  background-color: lemonchiffon;
+  color: rgb(48, 21, 1);
+  padding: 52px 18px;
+  text-align: center;
+}
+
+.sc2 h2 {
+  color: rgb(48, 21, 1);
+  font-size: 1.7rem;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.about-text {
+  color: rgb(48, 21, 1);
+  max-width: 720px;
+  margin: 0 auto 32px auto;
+  font-size: 0.98rem;
+}
+
+.cardcontain {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap: wrap;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: rgb(48, 21, 1);
+  color: wheat;
+  flex: 1 1 300px;
+  max-width: 430px;
+  padding: 22px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.card h3 {
+  color: wheat;
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+}
+
+.card ul {
+  padding-left: 18px;
+}
+
+.card li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+/* Portfolio Showcase Section */
+.sc3 {
+  background-color: rgb(48, 21, 1);
+  color: wheat;
+  padding: 52px 18px;
+  text-align: center;
+}
+
+.sc3 h2 {
+  color: wheat;
+  font-size: 1.7rem;
+  margin-bottom: 22px;
+}
+
+.projectcontain {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap: wrap;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background-color: lemonchiffon;
+  color: rgb(48, 21, 1);
+  flex: 1 1 280px;
+  max-width: 320px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-card h3 {
+  color: rgb(48, 21, 1);
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.project-card p {
+  color: rgb(48, 21, 1);
+  font-size: 0.92rem;
+  margin-bottom: 14px;
+}
+
+.tags {
+  display: inline-block;
+  background-color: wheat;
+  color: rgb(48, 21, 1);
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  background-color: rgb(29, 1, 0);
+  color: wheat;
+  text-align: center;
+  padding: 40px 18px;
+}
+
+footer h3 {
+  color: wheat;
+  margin-bottom: 10px;
+}
+
+footer p {
+  color: wheat;
+  max-width: 600px;
+  margin: 0 auto 10px auto;
+  font-size: 0.95rem;
+}
+
+footer a {
+  color: lemonchiffon;
+  font-weight: bold;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.65rem;
+  }
+
+  .headerr {
+    gap: 6px;
+  }
+
+  .r {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+
+  .cardcontain,
+  .projectcontain {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card,
+  .project-card {
+    width: 100%;
+    max-width: 420px;
+  }
+}
